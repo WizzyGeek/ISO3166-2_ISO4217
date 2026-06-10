@@ -1,0 +1,3156 @@
+[
+    {
+        "name": {
+            "common": "Italy",
+            "official": "Italian Republic",
+            "nativeName": [
+                {
+                    "lang": "ita",
+                    "official": "Repubblica italiana",
+                    "common": "Italia"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "IT"
+    },
+    {
+        "name": {
+            "common": "Australia",
+            "official": "Commonwealth of Australia",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Commonwealth of Australia",
+                    "common": "Australia"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "AUD",
+                "name": "Australian dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "AU"
+    },
+    {
+        "name": {
+            "common": "Trinidad and Tobago",
+            "official": "Republic of Trinidad and Tobago",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Trinidad and Tobago",
+                    "common": "Trinidad and Tobago"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "TTD",
+                "name": "Trinidad and Tobago dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "TT"
+    },
+    {
+        "name": {
+            "common": "Lebanon",
+            "official": "Lebanese Republic",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الجمهورية اللبنانية",
+                    "common": "لبنان"
+                },
+                {
+                    "lang": "fra",
+                    "official": "République libanaise",
+                    "common": "Liban"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "LBP",
+                "name": "Lebanese pound",
+                "symbol": "ل.ل"
+            }
+        ],
+        "cca2": "LB"
+    },
+    {
+        "name": {
+            "common": "Oman",
+            "official": "Sultanate of Oman",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "سلطنة عمان",
+                    "common": "عمان"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "OMR",
+                "name": "Omani rial",
+                "symbol": "ر.ع."
+            }
+        ],
+        "cca2": "OM"
+    },
+    {
+        "name": {
+            "common": "United Kingdom",
+            "official": "United Kingdom of Great Britain and Northern Ireland",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "United Kingdom of Great Britain and Northern Ireland",
+                    "common": "United Kingdom"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "GBP",
+                "name": "British pound",
+                "symbol": "£"
+            }
+        ],
+        "cca2": "GB"
+    },
+    {
+        "name": {
+            "common": "New Zealand",
+            "official": "New Zealand",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "New Zealand",
+                    "common": "New Zealand"
+                },
+                {
+                    "lang": "mri",
+                    "official": "Aotearoa",
+                    "common": "Aotearoa"
+                },
+                {
+                    "lang": "nzs",
+                    "official": "New Zealand",
+                    "common": "New Zealand"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "NZD",
+                "name": "New Zealand dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "NZ"
+    },
+    {
+        "name": {
+            "common": "Qatar",
+            "official": "State of Qatar",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "دولة قطر",
+                    "common": "قطر"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "QAR",
+                "name": "Qatari riyal",
+                "symbol": "ر.ق"
+            }
+        ],
+        "cca2": "QA"
+    },
+    {
+        "name": {
+            "common": "Jordan",
+            "official": "Hashemite Kingdom of Jordan",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "المملكة الأردنية الهاشمية",
+                    "common": "الأردن"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "JOD",
+                "name": "Jordanian dinar",
+                "symbol": "د.ا"
+            }
+        ],
+        "cca2": "JO"
+    },
+    {
+        "name": {
+            "common": "Germany",
+            "official": "Federal Republic of Germany",
+            "nativeName": [
+                {
+                    "lang": "deu",
+                    "official": "Bundesrepublik Deutschland",
+                    "common": "Deutschland"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "DE"
+    },
+    {
+        "name": {
+            "common": "Morocco",
+            "official": "Kingdom of Morocco",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "المملكة المغربية",
+                    "common": "المغرب"
+                },
+                {
+                    "lang": "ber",
+                    "official": "ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ",
+                    "common": "ⵍⵎⴰⵖⵔⵉⴱ"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MAD",
+                "name": "Moroccan dirham",
+                "symbol": "د.م."
+            }
+        ],
+        "cca2": "MA"
+    },
+    {
+        "name": {
+            "common": "Malta",
+            "official": "Republic of Malta",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Malta",
+                    "common": "Malta"
+                },
+                {
+                    "lang": "mlt",
+                    "official": "Repubblika ta ' Malta",
+                    "common": "Malta"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "MT"
+    },
+    {
+        "name": {
+            "common": "Taiwan",
+            "official": "Republic of China (Taiwan)",
+            "nativeName": [
+                {
+                    "lang": "zho",
+                    "official": "中華民國",
+                    "common": "台灣"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "TWD",
+                "name": "New Taiwan dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "TW"
+    },
+    {
+        "name": {
+            "common": "Mauritania",
+            "official": "Islamic Republic of Mauritania",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الجمهورية الإسلامية الموريتانية",
+                    "common": "موريتانيا"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MRU",
+                "name": "Mauritanian ouguiya",
+                "symbol": "UM"
+            }
+        ],
+        "cca2": "MR"
+    },
+    {
+        "name": {
+            "common": "Azerbaijan",
+            "official": "Republic of Azerbaijan",
+            "nativeName": [
+                {
+                    "lang": "aze",
+                    "official": "Azərbaycan Respublikası",
+                    "common": "Azərbaycan"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "AZN",
+                "name": "Azerbaijani manat",
+                "symbol": "₼"
+            }
+        ],
+        "cca2": "AZ"
+    },
+    {
+        "name": {
+            "common": "Sierra Leone",
+            "official": "Republic of Sierra Leone",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Sierra Leone",
+                    "common": "Sierra Leone"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "SLE",
+                "name": "Leone",
+                "symbol": "Le"
+            }
+        ],
+        "cca2": "SL"
+    },
+    {
+        "name": {
+            "common": "Romania",
+            "official": "Romania",
+            "nativeName": [
+                {
+                    "lang": "ron",
+                    "official": "România",
+                    "common": "România"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "RON",
+                "name": "Romanian leu",
+                "symbol": "lei"
+            }
+        ],
+        "cca2": "RO"
+    },
+    {
+        "name": {
+            "common": "Albania",
+            "official": "Republic of Albania",
+            "nativeName": [
+                {
+                    "lang": "sqi",
+                    "official": "Republika e Shqipërisë",
+                    "common": "Shqipëria"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "ALL",
+                "name": "Albanian lek",
+                "symbol": "L"
+            }
+        ],
+        "cca2": "AL"
+    },
+    {
+        "name": {
+            "common": "India",
+            "official": "Republic of India",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of India",
+                    "common": "India"
+                },
+                {
+                    "lang": "hin",
+                    "official": "भारत गणराज्य",
+                    "common": "भारत"
+                },
+                {
+                    "lang": "tam",
+                    "official": "இந்தியக் குடியரசு",
+                    "common": "இந்தியா"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "INR",
+                "name": "Indian rupee",
+                "symbol": "₹"
+            }
+        ],
+        "cca2": "IN"
+    },
+    {
+        "name": {
+            "common": "Peru",
+            "official": "Republic of Peru",
+            "nativeName": [
+                {
+                    "lang": "aym",
+                    "official": "Piruw Suyu",
+                    "common": "Piruw"
+                },
+                {
+                    "lang": "que",
+                    "official": "Piruw Ripuwlika",
+                    "common": "Piruw"
+                },
+                {
+                    "lang": "spa",
+                    "official": "República del Perú",
+                    "common": "Perú"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "PEN",
+                "name": "Peruvian sol",
+                "symbol": "S/ "
+            }
+        ],
+        "cca2": "PE"
+    },
+    {
+        "name": {
+            "common": "Uruguay",
+            "official": "Oriental Republic of Uruguay",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República Oriental del Uruguay",
+                    "common": "Uruguay"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "UYU",
+                "name": "Uruguayan peso",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "UY"
+    },
+    {
+        "name": {
+            "common": "Austria",
+            "official": "Republic of Austria",
+            "nativeName": [
+                {
+                    "lang": "bar",
+                    "official": "Republik Österreich",
+                    "common": "Österreich"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "AT"
+    },
+    {
+        "name": {
+            "common": "Libya",
+            "official": "State of Libya",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الدولة ليبيا",
+                    "common": "‏ليبيا"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "LYD",
+                "name": "Libyan dinar",
+                "symbol": "ل.د"
+            }
+        ],
+        "cca2": "LY"
+    },
+    {
+        "name": {
+            "common": "Tunisia",
+            "official": "Tunisian Republic",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الجمهورية التونسية",
+                    "common": "تونس"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "TND",
+                "name": "Tunisian dinar",
+                "symbol": "د.ت"
+            }
+        ],
+        "cca2": "TN"
+    },
+    {
+        "name": {
+            "common": "Mozambique",
+            "official": "Republic of Mozambique",
+            "nativeName": [
+                {
+                    "lang": "por",
+                    "official": "República de Moçambique",
+                    "common": "Moçambique"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MZN",
+                "name": "Mozambican metical",
+                "symbol": "MT"
+            }
+        ],
+        "cca2": "MZ"
+    },
+    {
+        "name": {
+            "common": "Costa Rica",
+            "official": "Republic of Costa Rica",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Costa Rica",
+                    "common": "Costa Rica"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CRC",
+                "name": "Costa Rican colón",
+                "symbol": "₡"
+            }
+        ],
+        "cca2": "CR"
+    },
+    {
+        "name": {
+            "common": "Dominican Republic",
+            "official": "Dominican Republic",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República Dominicana",
+                    "common": "República Dominicana"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "DOP",
+                "name": "Dominican peso",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "DO"
+    },
+    {
+        "name": {
+            "common": "Greece",
+            "official": "Hellenic Republic",
+            "nativeName": [
+                {
+                    "lang": "ell",
+                    "official": "Ελληνική Δημοκρατία",
+                    "common": "Ελλάδα"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "GR"
+    },
+    {
+        "name": {
+            "common": "Cambodia",
+            "official": "Kingdom of Cambodia",
+            "nativeName": [
+                {
+                    "lang": "khm",
+                    "official": "ព្រះរាជាណាចក្រកម្ពុជា",
+                    "common": "Kâmpŭchéa"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "KHR",
+                "name": "Cambodian riel",
+                "symbol": "៛"
+            }
+        ],
+        "cca2": "KH"
+    },
+    {
+        "name": {
+            "common": "North Macedonia",
+            "official": "Republic of North Macedonia",
+            "nativeName": [
+                {
+                    "lang": "mkd",
+                    "official": "Република Северна Македонија",
+                    "common": "Македонија"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MKD",
+                "name": "denar",
+                "symbol": "den"
+            }
+        ],
+        "cca2": "MK"
+    },
+    {
+        "name": {
+            "common": "Serbia",
+            "official": "Republic of Serbia",
+            "nativeName": [
+                {
+                    "lang": "srp",
+                    "official": "Република Србија",
+                    "common": "Србија"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "RSD",
+                "name": "Serbian dinar",
+                "symbol": "дин."
+            }
+        ],
+        "cca2": "RS"
+    },
+    {
+        "name": {
+            "common": "Syria",
+            "official": "Syrian Arab Republic",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الجمهورية العربية السورية",
+                    "common": "سوريا"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "SYP",
+                "name": "Syrian pound",
+                "symbol": "£"
+            }
+        ],
+        "cca2": "SY"
+    },
+    {
+        "name": {
+            "common": "South Africa",
+            "official": "Republic of South Africa",
+            "nativeName": [
+                {
+                    "lang": "afr",
+                    "official": "Republiek van Suid-Afrika",
+                    "common": "South Africa"
+                },
+                {
+                    "lang": "eng",
+                    "official": "Republic of South Africa",
+                    "common": "South Africa"
+                },
+                {
+                    "lang": "nbl",
+                    "official": "IRiphabliki yeSewula Afrika",
+                    "common": "Sewula Afrika"
+                },
+                {
+                    "lang": "nso",
+                    "official": "Rephaboliki ya Afrika-Borwa ",
+                    "common": "Afrika-Borwa"
+                },
+                {
+                    "lang": "sot",
+                    "official": "Rephaboliki ya Afrika Borwa",
+                    "common": "Afrika Borwa"
+                },
+                {
+                    "lang": "ssw",
+                    "official": "IRiphabhulikhi yeNingizimu Afrika",
+                    "common": "Ningizimu Afrika"
+                },
+                {
+                    "lang": "tsn",
+                    "official": "Rephaboliki ya Aforika Borwa",
+                    "common": "Aforika Borwa"
+                },
+                {
+                    "lang": "tso",
+                    "official": "Riphabliki ra Afrika Dzonga",
+                    "common": "Afrika Dzonga"
+                },
+                {
+                    "lang": "ven",
+                    "official": "Riphabuḽiki ya Afurika Tshipembe",
+                    "common": "Afurika Tshipembe"
+                },
+                {
+                    "lang": "xho",
+                    "official": "IRiphabliki yaseMzantsi Afrika",
+                    "common": "Mzantsi Afrika"
+                },
+                {
+                    "lang": "zul",
+                    "official": "IRiphabliki yaseNingizimu Afrika",
+                    "common": "Ningizimu Afrika"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "ZAR",
+                "name": "South African rand",
+                "symbol": "R"
+            }
+        ],
+        "cca2": "ZA"
+    },
+    {
+        "name": {
+            "common": "Panama",
+            "official": "Republic of Panama",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Panamá",
+                    "common": "Panamá"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "PAB",
+                "name": "Panamanian balboa",
+                "symbol": "B/."
+            }
+        ],
+        "cca2": "PA"
+    },
+    {
+        "name": {
+            "common": "Mexico",
+            "official": "United Mexican States",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "Estados Unidos Mexicanos",
+                    "common": "México"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MXN",
+                "name": "Mexican peso",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "MX"
+    },
+    {
+        "name": {
+            "common": "France",
+            "official": "French Republic",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "République française",
+                    "common": "France"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "FR"
+    },
+    {
+        "name": {
+            "common": "Benin",
+            "official": "Republic of Benin",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "République du Bénin",
+                    "common": "Bénin"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "XOF",
+                "name": "West African CFA franc",
+                "symbol": "Fr"
+            }
+        ],
+        "cca2": "BJ"
+    },
+    {
+        "name": {
+            "common": "Colombia",
+            "official": "Republic of Colombia",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Colombia",
+                    "common": "Colombia"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "COP",
+                "name": "Colombian peso",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "CO"
+    },
+    {
+        "name": {
+            "common": "Algeria",
+            "official": "People's Democratic Republic of Algeria",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الجمهورية الديمقراطية الشعبية الجزائرية",
+                    "common": "الجزائر"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "DZD",
+                "name": "Algerian dinar",
+                "symbol": "د.ج"
+            }
+        ],
+        "cca2": "DZ"
+    },
+    {
+        "name": {
+            "common": "Guatemala",
+            "official": "Republic of Guatemala",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Guatemala",
+                    "common": "Guatemala"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "GTQ",
+                "name": "Guatemalan quetzal",
+                "symbol": "Q"
+            }
+        ],
+        "cca2": "GT"
+    },
+    {
+        "name": {
+            "common": "Philippines",
+            "official": "Republic of the Philippines",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of the Philippines",
+                    "common": "Philippines"
+                },
+                {
+                    "lang": "fil",
+                    "official": "Republic of the Philippines",
+                    "common": "Pilipinas"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "PHP",
+                "name": "Philippine peso",
+                "symbol": "₱"
+            }
+        ],
+        "cca2": "PH"
+    },
+    {
+        "name": {
+            "common": "Hungary",
+            "official": "Hungary",
+            "nativeName": [
+                {
+                    "lang": "hun",
+                    "official": "Magyarország",
+                    "common": "Magyarország"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "HUF",
+                "name": "Hungarian forint",
+                "symbol": "Ft"
+            }
+        ],
+        "cca2": "HU"
+    },
+    {
+        "name": {
+            "common": "Sweden",
+            "official": "Kingdom of Sweden",
+            "nativeName": [
+                {
+                    "lang": "swe",
+                    "official": "Konungariket Sverige",
+                    "common": "Sverige"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "SEK",
+                "name": "Swedish krona",
+                "symbol": "kr"
+            }
+        ],
+        "cca2": "SE"
+    },
+    {
+        "name": {
+            "common": "Egypt",
+            "official": "Arab Republic of Egypt",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "جمهورية مصر العربية",
+                    "common": "مصر"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EGP",
+                "name": "Egyptian pound",
+                "symbol": "£"
+            }
+        ],
+        "cca2": "EG"
+    },
+    {
+        "name": {
+            "common": "Papua New Guinea",
+            "official": "Independent State of Papua New Guinea",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Independent State of Papua New Guinea",
+                    "common": "Papua New Guinea"
+                },
+                {
+                    "lang": "hmo",
+                    "official": "Independen Stet bilong Papua Niugini",
+                    "common": "Papua Niu Gini"
+                },
+                {
+                    "lang": "tpi",
+                    "official": "Independen Stet bilong Papua Niugini",
+                    "common": "Papua Niugini"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "PGK",
+                "name": "Papua New Guinean kina",
+                "symbol": "K"
+            }
+        ],
+        "cca2": "PG"
+    },
+    {
+        "name": {
+            "common": "Iran",
+            "official": "Islamic Republic of Iran",
+            "nativeName": [
+                {
+                    "lang": "fas",
+                    "official": "جمهوری اسلامی ایران",
+                    "common": "ایران"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "IRR",
+                "name": "Iranian rial",
+                "symbol": "﷼"
+            }
+        ],
+        "cca2": "IR"
+    },
+    {
+        "name": {
+            "common": "Switzerland",
+            "official": "Swiss Confederation",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "Confédération suisse",
+                    "common": "Suisse"
+                },
+                {
+                    "lang": "gsw",
+                    "official": "Schweizerische Eidgenossenschaft",
+                    "common": "Schweiz"
+                },
+                {
+                    "lang": "ita",
+                    "official": "Confederazione Svizzera",
+                    "common": "Svizzera"
+                },
+                {
+                    "lang": "roh",
+                    "official": "Confederaziun svizra",
+                    "common": "Svizra"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CHF",
+                "name": "Swiss franc",
+                "symbol": "Fr."
+            }
+        ],
+        "cca2": "CH"
+    },
+    {
+        "name": {
+            "common": "Japan",
+            "official": "Japan",
+            "nativeName": [
+                {
+                    "lang": "jpn",
+                    "official": "日本",
+                    "common": "日本"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "JPY",
+                "name": "Japanese yen",
+                "symbol": "¥"
+            }
+        ],
+        "cca2": "JP"
+    },
+    {
+        "name": {
+            "common": "Slovakia",
+            "official": "Slovak Republic",
+            "nativeName": [
+                {
+                    "lang": "slk",
+                    "official": "Slovenská republika",
+                    "common": "Slovensko"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "SK"
+    },
+    {
+        "name": {
+            "common": "China",
+            "official": "People's Republic of China",
+            "nativeName": [
+                {
+                    "lang": "zho",
+                    "official": "中华人民共和国",
+                    "common": "中国"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CNY",
+                "name": "Chinese yuan",
+                "symbol": "¥"
+            }
+        ],
+        "cca2": "CN"
+    },
+    {
+        "name": {
+            "common": "Malaysia",
+            "official": "Malaysia",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Malaysia",
+                    "common": "Malaysia"
+                },
+                {
+                    "lang": "msa",
+                    "official": "مليسيا",
+                    "common": "مليسيا"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MYR",
+                "name": "Malaysian ringgit",
+                "symbol": "RM"
+            }
+        ],
+        "cca2": "MY"
+    },
+    {
+        "name": {
+            "common": "Georgia",
+            "official": "Georgia",
+            "nativeName": [
+                {
+                    "lang": "kat",
+                    "official": "საქართველო",
+                    "common": "საქართველო"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "GEL",
+                "name": "lari",
+                "symbol": "₾"
+            }
+        ],
+        "cca2": "GE"
+    },
+    {
+        "name": {
+            "common": "Turkmenistan",
+            "official": "Turkmenistan",
+            "nativeName": [
+                {
+                    "lang": "rus",
+                    "official": "Туркменистан",
+                    "common": "Туркмения"
+                },
+                {
+                    "lang": "tuk",
+                    "official": "Türkmenistan",
+                    "common": "Türkmenistan"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "TMT",
+                "name": "Turkmenistan manat",
+                "symbol": "m"
+            }
+        ],
+        "cca2": "TM"
+    },
+    {
+        "name": {
+            "common": "Bahrain",
+            "official": "Kingdom of Bahrain",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "مملكة البحرين",
+                    "common": "‏البحرين"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BHD",
+                "name": "Bahraini dinar",
+                "symbol": ".د.ب"
+            }
+        ],
+        "cca2": "BH"
+    },
+    {
+        "name": {
+            "common": "Vietnam",
+            "official": "Socialist Republic of Vietnam",
+            "nativeName": [
+                {
+                    "lang": "vie",
+                    "official": "Cộng hòa xã hội chủ nghĩa Việt Nam",
+                    "common": "Việt Nam"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "VND",
+                "name": "Vietnamese đồng",
+                "symbol": "₫"
+            }
+        ],
+        "cca2": "VN"
+    },
+    {
+        "name": {
+            "common": "Togo",
+            "official": "Togolese Republic",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "République togolaise",
+                    "common": "Togo"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "XOF",
+                "name": "West African CFA franc",
+                "symbol": "Fr"
+            }
+        ],
+        "cca2": "TG"
+    },
+    {
+        "name": {
+            "common": "Nicaragua",
+            "official": "Republic of Nicaragua",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Nicaragua",
+                    "common": "Nicaragua"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "NIO",
+                "name": "Nicaraguan córdoba",
+                "symbol": "C$"
+            }
+        ],
+        "cca2": "NI"
+    },
+    {
+        "name": {
+            "common": "Latvia",
+            "official": "Republic of Latvia",
+            "nativeName": [
+                {
+                    "lang": "lav",
+                    "official": "Latvijas Republikas",
+                    "common": "Latvija"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "LV"
+    },
+    {
+        "name": {
+            "common": "Nigeria",
+            "official": "Federal Republic of Nigeria",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Federal Republic of Nigeria",
+                    "common": "Nigeria"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "NGN",
+                "name": "Nigerian naira",
+                "symbol": "₦"
+            }
+        ],
+        "cca2": "NG"
+    },
+    {
+        "name": {
+            "common": "Brunei",
+            "official": "Nation of Brunei, Abode of Peace",
+            "nativeName": [
+                {
+                    "lang": "msa",
+                    "official": "Nation of Brunei, Abode Damai",
+                    "common": "Negara Brunei Darussalam"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BND",
+                "name": "Brunei dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "BN"
+    },
+    {
+        "name": {
+            "common": "Bolivia",
+            "official": "Plurinational State of Bolivia",
+            "nativeName": [
+                {
+                    "lang": "aym",
+                    "official": "Wuliwya Suyu",
+                    "common": "Wuliwya"
+                },
+                {
+                    "lang": "grn",
+                    "official": "Tetã Volívia",
+                    "common": "Volívia"
+                },
+                {
+                    "lang": "que",
+                    "official": "Buliwya Mamallaqta",
+                    "common": "Buliwya"
+                },
+                {
+                    "lang": "spa",
+                    "official": "Estado Plurinacional de Bolivia",
+                    "common": "Bolivia"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BOB",
+                "name": "Bolivian boliviano",
+                "symbol": "Bs."
+            }
+        ],
+        "cca2": "BO"
+    },
+    {
+        "name": {
+            "common": "Guyana",
+            "official": "Co-operative Republic of Guyana",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Co-operative Republic of Guyana",
+                    "common": "Guyana"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "GYD",
+                "name": "Guyanese dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "GY"
+    },
+    {
+        "name": {
+            "common": "DR Congo",
+            "official": "Democratic Republic of the Congo",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "République démocratique du Congo",
+                    "common": "RD Congo"
+                },
+                {
+                    "lang": "kon",
+                    "official": "Repubilika ya Kongo Demokratiki",
+                    "common": "Repubilika ya Kongo Demokratiki"
+                },
+                {
+                    "lang": "lin",
+                    "official": "Republiki ya Kongó Demokratiki",
+                    "common": "Republiki ya Kongó Demokratiki"
+                },
+                {
+                    "lang": "lua",
+                    "official": "Ditunga dia Kongu wa Mungalaata",
+                    "common": "Ditunga dia Kongu wa Mungalaata"
+                },
+                {
+                    "lang": "swa",
+                    "official": "Jamhuri ya Kidemokrasia ya Kongo",
+                    "common": "Jamhuri ya Kidemokrasia ya Kongo"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CDF",
+                "name": "Congolese franc",
+                "symbol": "FC"
+            }
+        ],
+        "cca2": "CD"
+    },
+    {
+        "name": {
+            "common": "Sri Lanka",
+            "official": "Democratic Socialist Republic of Sri Lanka",
+            "nativeName": [
+                {
+                    "lang": "sin",
+                    "official": "ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජය",
+                    "common": "ශ්‍රී ලංකාව"
+                },
+                {
+                    "lang": "tam",
+                    "official": "இலங்கை சனநாயக சோசலிசக் குடியரசு",
+                    "common": "இலங்கை"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "LKR",
+                "name": "Sri Lankan rupee",
+                "symbol": "Rs  රු"
+            }
+        ],
+        "cca2": "LK"
+    },
+    {
+        "name": {
+            "common": "Argentina",
+            "official": "Argentine Republic",
+            "nativeName": [
+                {
+                    "lang": "grn",
+                    "official": "Argentine Republic",
+                    "common": "Argentina"
+                },
+                {
+                    "lang": "spa",
+                    "official": "República Argentina",
+                    "common": "Argentina"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "ARS",
+                "name": "Argentine peso",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "AR"
+    },
+    {
+        "name": {
+            "common": "Ireland",
+            "official": "Republic of Ireland",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Ireland",
+                    "common": "Ireland"
+                },
+                {
+                    "lang": "gle",
+                    "official": "Poblacht na hÉireann",
+                    "common": "Éire"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "IE"
+    },
+    {
+        "name": {
+            "common": "Bangladesh",
+            "official": "People's Republic of Bangladesh",
+            "nativeName": [
+                {
+                    "lang": "ben",
+                    "official": "বাংলাদেশ গণপ্রজাতন্ত্রী",
+                    "common": "বাংলাদেশ"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BDT",
+                "name": "Bangladeshi taka",
+                "symbol": "৳"
+            }
+        ],
+        "cca2": "BD"
+    },
+    {
+        "name": {
+            "common": "South Korea",
+            "official": "Republic of Korea",
+            "nativeName": [
+                {
+                    "lang": "kor",
+                    "official": "대한민국",
+                    "common": "한국"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "KRW",
+                "name": "South Korean won",
+                "symbol": "₩"
+            }
+        ],
+        "cca2": "KR"
+    },
+    {
+        "name": {
+            "common": "Croatia",
+            "official": "Republic of Croatia",
+            "nativeName": [
+                {
+                    "lang": "hrv",
+                    "official": "Republika Hrvatska",
+                    "common": "Hrvatska"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "HR"
+    },
+    {
+        "name": {
+            "common": "Ukraine",
+            "official": "Ukraine",
+            "nativeName": [
+                {
+                    "lang": "ukr",
+                    "official": "Україна",
+                    "common": "Україна"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "UAH",
+                "name": "Ukrainian hryvnia",
+                "symbol": "₴"
+            }
+        ],
+        "cca2": "UA"
+    },
+    {
+        "name": {
+            "common": "Hong Kong",
+            "official": "Hong Kong Special Administrative Region of the People's Republic of China",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Hong Kong Special Administrative Region of the People's Republic of China",
+                    "common": "Hong Kong"
+                },
+                {
+                    "lang": "zho",
+                    "official": "中华人民共和国香港特别行政区",
+                    "common": "香港"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "HKD",
+                "name": "Hong Kong dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "HK"
+    },
+    {
+        "name": {
+            "common": "Jamaica",
+            "official": "Jamaica",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Jamaica",
+                    "common": "Jamaica"
+                },
+                {
+                    "lang": "jam",
+                    "official": "Jamaica",
+                    "common": "Jamaica"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "JMD",
+                "name": "Jamaican dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "JM"
+    },
+    {
+        "name": {
+            "common": "Sudan",
+            "official": "Republic of the Sudan",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "جمهورية السودان",
+                    "common": "السودان"
+                },
+                {
+                    "lang": "eng",
+                    "official": "Republic of the Sudan",
+                    "common": "Sudan"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "SDG",
+                "name": "Sudanese pound",
+                "symbol": "ج.س"
+            }
+        ],
+        "cca2": "SD"
+    },
+    {
+        "name": {
+            "common": "Ethiopia",
+            "official": "Federal Democratic Republic of Ethiopia",
+            "nativeName": [
+                {
+                    "lang": "amh",
+                    "official": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ",
+                    "common": "ኢትዮጵያ"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "ETB",
+                "name": "Ethiopian birr",
+                "symbol": "Br"
+            }
+        ],
+        "cca2": "ET"
+    },
+    {
+        "name": {
+            "common": "Turkey",
+            "official": "Republic of Turkey",
+            "nativeName": [
+                {
+                    "lang": "tur",
+                    "official": "Türkiye Cumhuriyeti",
+                    "common": "Türkiye"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "TRY",
+                "name": "Turkish lira",
+                "symbol": "₺"
+            }
+        ],
+        "cca2": "TR"
+    },
+    {
+        "name": {
+            "common": "Bosnia and Herzegovina",
+            "official": "Bosnia and Herzegovina",
+            "nativeName": [
+                {
+                    "lang": "bos",
+                    "official": "Bosna i Hercegovina",
+                    "common": "Bosna i Hercegovina"
+                },
+                {
+                    "lang": "hrv",
+                    "official": "Bosna i Hercegovina",
+                    "common": "Bosna i Hercegovina"
+                },
+                {
+                    "lang": "srp",
+                    "official": "Босна и Херцеговина",
+                    "common": "Босна и Херцеговина"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BAM",
+                "name": "Bosnia and Herzegovina convertible mark",
+                "symbol": "KM"
+            }
+        ],
+        "cca2": "BA"
+    },
+    {
+        "name": {
+            "common": "Myanmar",
+            "official": "Republic of the Union of Myanmar",
+            "nativeName": [
+                {
+                    "lang": "mya",
+                    "official": "ပြည်ထောင်စု သမ္မတ မြန်မာနိုင်ငံတော်",
+                    "common": "မြန်မာ"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MMK",
+                "name": "Burmese kyat",
+                "symbol": "Ks"
+            }
+        ],
+        "cca2": "MM"
+    },
+    {
+        "name": {
+            "common": "Estonia",
+            "official": "Republic of Estonia",
+            "nativeName": [
+                {
+                    "lang": "est",
+                    "official": "Eesti Vabariik",
+                    "common": "Eesti"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "EE"
+    },
+    {
+        "name": {
+            "common": "Iraq",
+            "official": "Republic of Iraq",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "جمهورية العراق",
+                    "common": "العراق"
+                },
+                {
+                    "lang": "arc",
+                    "official": "ܩܘܼܛܢܵܐ ܐܝܼܪܲܩ",
+                    "common": "ܩܘܼܛܢܵܐ"
+                },
+                {
+                    "lang": "ckb",
+                    "official": "کۆماری عێراق",
+                    "common": "کۆماری"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "IQD",
+                "name": "Iraqi dinar",
+                "symbol": "ع.د"
+            }
+        ],
+        "cca2": "IQ"
+    },
+    {
+        "name": {
+            "common": "Djibouti",
+            "official": "Republic of Djibouti",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "جمهورية جيبوتي",
+                    "common": "جيبوتي‎"
+                },
+                {
+                    "lang": "fra",
+                    "official": "République de Djibouti",
+                    "common": "Djibouti"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "DJF",
+                "name": "Djiboutian franc",
+                "symbol": "Fr"
+            }
+        ],
+        "cca2": "DJ"
+    },
+    {
+        "name": {
+            "common": "Thailand",
+            "official": "Kingdom of Thailand",
+            "nativeName": [
+                {
+                    "lang": "tha",
+                    "official": "ราชอาณาจักรไทย",
+                    "common": "ประเทศไทย"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "THB",
+                "name": "Thai baht",
+                "symbol": "฿"
+            }
+        ],
+        "cca2": "TH"
+    },
+    {
+        "name": {
+            "common": "Brazil",
+            "official": "Federative Republic of Brazil",
+            "nativeName": [
+                {
+                    "lang": "por",
+                    "official": "República Federativa do Brasil",
+                    "common": "Brasil"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BRL",
+                "name": "Brazilian real",
+                "symbol": "R$"
+            }
+        ],
+        "cca2": "BR"
+    },
+    {
+        "name": {
+            "common": "Spain",
+            "official": "Kingdom of Spain",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "Reino de España",
+                    "common": "España"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "ES"
+    },
+    {
+        "name": {
+            "common": "Guam",
+            "official": "Guam",
+            "nativeName": [
+                {
+                    "lang": "cha",
+                    "official": "Guåhån",
+                    "common": "Guåhån"
+                },
+                {
+                    "lang": "eng",
+                    "official": "Guam",
+                    "common": "Guam"
+                },
+                {
+                    "lang": "spa",
+                    "official": "Guam",
+                    "common": "Guam"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "USD",
+                "name": "United States dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "GU"
+    },
+    {
+        "name": {
+            "common": "Kenya",
+            "official": "Republic of Kenya",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Kenya",
+                    "common": "Kenya"
+                },
+                {
+                    "lang": "swa",
+                    "official": "Republic of Kenya",
+                    "common": "Kenya"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "KES",
+                "name": "Kenyan shilling",
+                "symbol": "Sh"
+            }
+        ],
+        "cca2": "KE"
+    },
+    {
+        "name": {
+            "common": "United Arab Emirates",
+            "official": "United Arab Emirates",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "الإمارات العربية المتحدة",
+                    "common": "دولة الإمارات العربية المتحدة"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "AED",
+                "name": "United Arab Emirates dirham",
+                "symbol": "د.إ"
+            }
+        ],
+        "cca2": "AE"
+    },
+    {
+        "name": {
+            "common": "Moldova",
+            "official": "Republic of Moldova",
+            "nativeName": [
+                {
+                    "lang": "ron",
+                    "official": "Republica Moldova",
+                    "common": "Moldova"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MDL",
+                "name": "Moldovan leu",
+                "symbol": "L"
+            }
+        ],
+        "cca2": "MD"
+    },
+    {
+        "name": {
+            "common": "Ghana",
+            "official": "Republic of Ghana",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Ghana",
+                    "common": "Ghana"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "GHS",
+                "name": "Ghanaian cedi",
+                "symbol": "₵"
+            }
+        ],
+        "cca2": "GH"
+    },
+    {
+        "name": {
+            "common": "New Caledonia",
+            "official": "New Caledonia",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "Nouvelle-Calédonie",
+                    "common": "Nouvelle-Calédonie"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "XPF",
+                "name": "CFP franc",
+                "symbol": "₣"
+            }
+        ],
+        "cca2": "NC"
+    },
+    {
+        "name": {
+            "common": "Belarus",
+            "official": "Republic of Belarus",
+            "nativeName": [
+                {
+                    "lang": "bel",
+                    "official": "Рэспубліка Беларусь",
+                    "common": "Белару́сь"
+                },
+                {
+                    "lang": "rus",
+                    "official": "Республика Беларусь",
+                    "common": "Беларусь"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BYN",
+                "name": "Belarusian ruble",
+                "symbol": "Br"
+            }
+        ],
+        "cca2": "BY"
+    },
+    {
+        "name": {
+            "common": "Russia",
+            "official": "Russian Federation",
+            "nativeName": [
+                {
+                    "lang": "rus",
+                    "official": "Российская Федерация",
+                    "common": "Россия"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "RUB",
+                "name": "Russian ruble",
+                "symbol": "₽"
+            }
+        ],
+        "cca2": "RU"
+    },
+    {
+        "name": {
+            "common": "Denmark",
+            "official": "Kingdom of Denmark",
+            "nativeName": [
+                {
+                    "lang": "dan",
+                    "official": "Kongeriget Danmark",
+                    "common": "Danmark"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "DKK",
+                "name": "Danish krone",
+                "symbol": "kr"
+            }
+        ],
+        "cca2": "DK"
+    },
+    {
+        "name": {
+            "common": "Luxembourg",
+            "official": "Grand Duchy of Luxembourg",
+            "nativeName": [
+                {
+                    "lang": "deu",
+                    "official": "Großherzogtum Luxemburg",
+                    "common": "Luxemburg"
+                },
+                {
+                    "lang": "fra",
+                    "official": "Grand-Duché de Luxembourg",
+                    "common": "Luxembourg"
+                },
+                {
+                    "lang": "ltz",
+                    "official": "Groussherzogtum Lëtzebuerg",
+                    "common": "Lëtzebuerg"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "LU"
+    },
+    {
+        "name": {
+            "common": "Cameroon",
+            "official": "Republic of Cameroon",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Cameroon",
+                    "common": "Cameroon"
+                },
+                {
+                    "lang": "fra",
+                    "official": "République du Cameroun",
+                    "common": "Cameroun"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "XAF",
+                "name": "Central African CFA franc",
+                "symbol": "Fr"
+            }
+        ],
+        "cca2": "CM"
+    },
+    {
+        "name": {
+            "common": "Venezuela",
+            "official": "Bolivarian Republic of Venezuela",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República Bolivariana de Venezuela",
+                    "common": "Venezuela"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "VES",
+                "name": "Venezuelan bolívar soberano",
+                "symbol": "Bs.S."
+            }
+        ],
+        "cca2": "VE"
+    },
+    {
+        "name": {
+            "common": "Angola",
+            "official": "Republic of Angola",
+            "nativeName": [
+                {
+                    "lang": "por",
+                    "official": "República de Angola",
+                    "common": "Angola"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "AOA",
+                "name": "Angolan kwanza",
+                "symbol": "Kz"
+            }
+        ],
+        "cca2": "AO"
+    },
+    {
+        "name": {
+            "common": "Pakistan",
+            "official": "Islamic Republic of Pakistan",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Islamic Republic of Pakistan",
+                    "common": "Pakistan"
+                },
+                {
+                    "lang": "urd",
+                    "official": "اسلامی جمہوریۂ پاكستان",
+                    "common": "پاكستان"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "PKR",
+                "name": "Pakistani rupee",
+                "symbol": "₨"
+            }
+        ],
+        "cca2": "PK"
+    },
+    {
+        "name": {
+            "common": "Uzbekistan",
+            "official": "Republic of Uzbekistan",
+            "nativeName": [
+                {
+                    "lang": "rus",
+                    "official": "Республика Узбекистан",
+                    "common": "Узбекистан"
+                },
+                {
+                    "lang": "uzb",
+                    "official": "O'zbekiston Respublikasi",
+                    "common": "O‘zbekiston"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "UZS",
+                "name": "Uzbekistani soʻm",
+                "symbol": "so'm"
+            }
+        ],
+        "cca2": "UZ"
+    },
+    {
+        "name": {
+            "common": "Canada",
+            "official": "Canada",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Canada",
+                    "common": "Canada"
+                },
+                {
+                    "lang": "fra",
+                    "official": "Canada",
+                    "common": "Canada"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CAD",
+                "name": "Canadian dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "CA"
+    },
+    {
+        "name": {
+            "common": "Indonesia",
+            "official": "Republic of Indonesia",
+            "nativeName": [
+                {
+                    "lang": "ind",
+                    "official": "Republik Indonesia",
+                    "common": "Indonesia"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "IDR",
+                "name": "Indonesian rupiah",
+                "symbol": "Rp"
+            }
+        ],
+        "cca2": "ID"
+    },
+    {
+        "name": {
+            "common": "Netherlands",
+            "official": "Kingdom of the Netherlands",
+            "nativeName": [
+                {
+                    "lang": "nld",
+                    "official": "Koninkrijk der Nederlanden",
+                    "common": "Nederland"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "NL"
+    },
+    {
+        "name": {
+            "common": "Norway",
+            "official": "Kingdom of Norway",
+            "nativeName": [
+                {
+                    "lang": "nno",
+                    "official": "Kongeriket Noreg",
+                    "common": "Noreg"
+                },
+                {
+                    "lang": "nob",
+                    "official": "Kongeriket Norge",
+                    "common": "Norge"
+                },
+                {
+                    "lang": "smi",
+                    "official": "Norgga gonagasriika",
+                    "common": "Norgga"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "NOK",
+                "name": "Norwegian krone",
+                "symbol": "kr"
+            }
+        ],
+        "cca2": "NO"
+    },
+    {
+        "name": {
+            "common": "Honduras",
+            "official": "Republic of Honduras",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Honduras",
+                    "common": "Honduras"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "HNL",
+                "name": "Honduran lempira",
+                "symbol": "L"
+            }
+        ],
+        "cca2": "HN"
+    },
+    {
+        "name": {
+            "common": "Montenegro",
+            "official": "Montenegro",
+            "nativeName": [
+                {
+                    "lang": "cnr",
+                    "official": "Црна Гора",
+                    "common": "Црна Гора"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "ME"
+    },
+    {
+        "name": {
+            "common": "Portugal",
+            "official": "Portuguese Republic",
+            "nativeName": [
+                {
+                    "lang": "por",
+                    "official": "República Portuguesa",
+                    "common": "Portugal"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "PT"
+    },
+    {
+        "name": {
+            "common": "Israel",
+            "official": "State of Israel",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "دولة إسرائيل",
+                    "common": "إسرائيل"
+                },
+                {
+                    "lang": "heb",
+                    "official": "מדינת ישראל",
+                    "common": "ישראל"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "ILS",
+                "name": "Israeli new shekel",
+                "symbol": "₪"
+            }
+        ],
+        "cca2": "IL"
+    },
+    {
+        "name": {
+            "common": "Saudi Arabia",
+            "official": "Kingdom of Saudi Arabia",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "المملكة العربية السعودية",
+                    "common": "العربية السعودية"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "SAR",
+                "name": "Saudi riyal",
+                "symbol": "ر.س"
+            }
+        ],
+        "cca2": "SA"
+    },
+    {
+        "name": {
+            "common": "Chile",
+            "official": "Republic of Chile",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República de Chile",
+                    "common": "Chile"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CLP",
+                "name": "Chilean peso",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "CL"
+    },
+    {
+        "name": {
+            "common": "Armenia",
+            "official": "Republic of Armenia",
+            "nativeName": [
+                {
+                    "lang": "hye",
+                    "official": "Հայաստանի Հանրապետություն",
+                    "common": "Հայաստան"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "AMD",
+                "name": "Armenian dram",
+                "symbol": "֏"
+            }
+        ],
+        "cca2": "AM"
+    },
+    {
+        "name": {
+            "common": "Belgium",
+            "official": "Kingdom of Belgium",
+            "nativeName": [
+                {
+                    "lang": "deu",
+                    "official": "Königreich Belgien",
+                    "common": "Belgien"
+                },
+                {
+                    "lang": "fra",
+                    "official": "Royaume de Belgique",
+                    "common": "Belgique"
+                },
+                {
+                    "lang": "nld",
+                    "official": "Koninkrijk België",
+                    "common": "België"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "BE"
+    },
+    {
+        "name": {
+            "common": "Slovenia",
+            "official": "Republic of Slovenia",
+            "nativeName": [
+                {
+                    "lang": "slv",
+                    "official": "Republika Slovenija",
+                    "common": "Slovenija"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "SI"
+    },
+    {
+        "name": {
+            "common": "Ivory Coast",
+            "official": "Republic of Côte d'Ivoire",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "République de Côte d'Ivoire",
+                    "common": "Côte d'Ivoire"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "XOF",
+                "name": "West African CFA franc",
+                "symbol": "Fr"
+            }
+        ],
+        "cca2": "CI"
+    },
+    {
+        "name": {
+            "common": "Tanzania",
+            "official": "United Republic of Tanzania",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "United Republic of Tanzania",
+                    "common": "Tanzania"
+                },
+                {
+                    "lang": "swa",
+                    "official": "Jamhuri ya Muungano wa Tanzania",
+                    "common": "Tanzania"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "TZS",
+                "name": "Tanzanian shilling",
+                "symbol": "Sh"
+            }
+        ],
+        "cca2": "TZ"
+    },
+    {
+        "name": {
+            "common": "United States",
+            "official": "United States of America",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "United States of America",
+                    "common": "United States"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "USD",
+                "name": "United States dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "US"
+    },
+    {
+        "name": {
+            "common": "Macau",
+            "official": "Macao Special Administrative Region of the People's Republic of China",
+            "nativeName": [
+                {
+                    "lang": "por",
+                    "official": "Região Administrativa Especial de Macau da República Popular da China",
+                    "common": "Macau"
+                },
+                {
+                    "lang": "zho",
+                    "official": "中华人民共和国澳门特别行政区",
+                    "common": "澳门"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MOP",
+                "name": "Macanese pataca",
+                "symbol": "P"
+            }
+        ],
+        "cca2": "MO"
+    },
+    {
+        "name": {
+            "common": "Kazakhstan",
+            "official": "Republic of Kazakhstan",
+            "nativeName": [
+                {
+                    "lang": "kaz",
+                    "official": "Қазақстан Республикасы",
+                    "common": "Қазақстан"
+                },
+                {
+                    "lang": "rus",
+                    "official": "Республика Казахстан",
+                    "common": "Казахстан"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "KZT",
+                "name": "Kazakhstani tenge",
+                "symbol": "₸"
+            }
+        ],
+        "cca2": "KZ"
+    },
+    {
+        "name": {
+            "common": "Poland",
+            "official": "Republic of Poland",
+            "nativeName": [
+                {
+                    "lang": "pol",
+                    "official": "Rzeczpospolita Polska",
+                    "common": "Polska"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "PLN",
+                "name": "Polish złoty",
+                "symbol": "zł"
+            }
+        ],
+        "cca2": "PL"
+    },
+    {
+        "name": {
+            "common": "Mauritius",
+            "official": "Republic of Mauritius",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Mauritius",
+                    "common": "Mauritius"
+                },
+                {
+                    "lang": "fra",
+                    "official": "République de Maurice",
+                    "common": "Maurice"
+                },
+                {
+                    "lang": "mfe",
+                    "official": "Republik Moris",
+                    "common": "Moris"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "MUR",
+                "name": "Mauritian rupee",
+                "symbol": "₨"
+            }
+        ],
+        "cca2": "MU"
+    },
+    {
+        "name": {
+            "common": "Afghanistan",
+            "official": "Islamic Republic of Afghanistan",
+            "nativeName": [
+                {
+                    "lang": "prs",
+                    "official": "جمهوری اسلامی افغانستان",
+                    "common": "افغانستان"
+                },
+                {
+                    "lang": "pus",
+                    "official": "د افغانستان اسلامي جمهوریت",
+                    "common": "افغانستان"
+                },
+                {
+                    "lang": "tuk",
+                    "official": "Owganystan Yslam Respublikasy",
+                    "common": "Owganystan"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "AFN",
+                "name": "Afghan afghani",
+                "symbol": "؋"
+            }
+        ],
+        "cca2": "AF"
+    },
+    {
+        "name": {
+            "common": "Uganda",
+            "official": "Republic of Uganda",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Uganda",
+                    "common": "Uganda"
+                },
+                {
+                    "lang": "swa",
+                    "official": "Republic of Uganda",
+                    "common": "Uganda"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "UGX",
+                "name": "Ugandan shilling",
+                "symbol": "Sh"
+            }
+        ],
+        "cca2": "UG"
+    },
+    {
+        "name": {
+            "common": "Kuwait",
+            "official": "State of Kuwait",
+            "nativeName": [
+                {
+                    "lang": "ara",
+                    "official": "دولة الكويت",
+                    "common": "الكويت"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "KWD",
+                "name": "Kuwaiti dinar",
+                "symbol": "د.ك"
+            }
+        ],
+        "cca2": "KW"
+    },
+    {
+        "name": {
+            "common": "Ecuador",
+            "official": "Republic of Ecuador",
+            "nativeName": [
+                {
+                    "lang": "spa",
+                    "official": "República del Ecuador",
+                    "common": "Ecuador"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "USD",
+                "name": "United States dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "EC"
+    },
+    {
+        "name": {
+            "common": "Lithuania",
+            "official": "Republic of Lithuania",
+            "nativeName": [
+                {
+                    "lang": "lit",
+                    "official": "Lietuvos Respublikos",
+                    "common": "Lietuva"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "LT"
+    },
+    {
+        "name": {
+            "common": "Singapore",
+            "official": "Republic of Singapore",
+            "nativeName": [
+                {
+                    "lang": "eng",
+                    "official": "Republic of Singapore",
+                    "common": "Singapore"
+                },
+                {
+                    "lang": "zho",
+                    "official": "新加坡共和国",
+                    "common": "新加坡"
+                },
+                {
+                    "lang": "msa",
+                    "official": "Republik Singapura",
+                    "common": "Singapura"
+                },
+                {
+                    "lang": "tam",
+                    "official": "சிங்கப்பூர் குடியரசு",
+                    "common": "சிங்கப்பூர்"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "SGD",
+                "name": "Singapore dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "SG"
+    },
+    {
+        "name": {
+            "common": "Finland",
+            "official": "Republic of Finland",
+            "nativeName": [
+                {
+                    "lang": "fin",
+                    "official": "Suomen tasavalta",
+                    "common": "Suomi"
+                },
+                {
+                    "lang": "swe",
+                    "official": "Republiken Finland",
+                    "common": "Finland"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "EUR",
+                "name": "euro",
+                "symbol": "€"
+            }
+        ],
+        "cca2": "FI"
+    },
+    {
+        "name": {
+            "common": "Bulgaria",
+            "official": "Republic of Bulgaria",
+            "nativeName": [
+                {
+                    "lang": "bul",
+                    "official": "Република България",
+                    "common": "България"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "BGN",
+                "name": "Bulgarian lev",
+                "symbol": "лв"
+            }
+        ],
+        "cca2": "BG"
+    },
+    {
+        "name": {
+            "common": "Republic of the Congo",
+            "official": "Republic of the Congo",
+            "nativeName": [
+                {
+                    "lang": "fra",
+                    "official": "République du Congo",
+                    "common": "République du Congo"
+                },
+                {
+                    "lang": "kon",
+                    "official": "Repubilika ya Kongo",
+                    "common": "Repubilika ya Kongo"
+                },
+                {
+                    "lang": "lin",
+                    "official": "Republíki ya Kongó",
+                    "common": "Republíki ya Kongó"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "XAF",
+                "name": "Central African CFA franc",
+                "symbol": "Fr"
+            }
+        ],
+        "cca2": "CG"
+    },
+    {
+        "name": {
+            "common": "Zimbabwe",
+            "official": "Republic of Zimbabwe",
+            "nativeName": [
+                {
+                    "lang": "bwg",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "eng",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "kck",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "khi",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "ndc",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "nde",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "nya",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "sna",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "sot",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "toi",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "tsn",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "tso",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "ven",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "xho",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                },
+                {
+                    "lang": "zib",
+                    "official": "Republic of Zimbabwe",
+                    "common": "Zimbabwe"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "ZWL",
+                "name": "Zimbabwean dollar",
+                "symbol": "$"
+            }
+        ],
+        "cca2": "ZW"
+    },
+    {
+        "name": {
+            "common": "Czechia",
+            "official": "Czech Republic",
+            "nativeName": [
+                {
+                    "lang": "ces",
+                    "official": "Česká republika",
+                    "common": "Česko"
+                },
+                {
+                    "lang": "slk",
+                    "official": "Česká republika",
+                    "common": "Česko"
+                }
+            ]
+        },
+        "currencies": [
+            {
+                "code": "CZK",
+                "name": "Czech koruna",
+                "symbol": "Kč"
+            }
+        ],
+        "cca2": "CZ"
+    }
+]
